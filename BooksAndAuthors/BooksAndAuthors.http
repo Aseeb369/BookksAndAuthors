@@ -1,0 +1,6 @@
+@BooksAndAuthors_HostAddress = http://localhost:5075
+
+GET {{BooksAndAuthors_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
