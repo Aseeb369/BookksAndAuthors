@@ -453,11 +453,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\91884\\Desktop\\Aseeb Projects\\BooksAndAuthors\\BooksAndAuthors\\BooksAndAuthors.csproj",
-      "projectName": "BooksAndAuthors",
-      "projectPath": "C:\\Users\\91884\\Desktop\\Aseeb Projects\\BooksAndAuthors\\BooksAndAuthors\\BooksAndAuthors.csproj",
+      "projectUniqueName": "C:\\Users\\91884\\Desktop\\dummyBook\\DummyBook\\DummyBook\\DummyBook.csproj",
+      "projectName": "DummyBook",
+      "projectPath": "C:\\Users\\91884\\Desktop\\dummyBook\\DummyBook\\DummyBook\\DummyBook.csproj",
       "packagesPath": "C:\\Users\\91884\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\91884\\Desktop\\Aseeb Projects\\BooksAndAuthors\\BooksAndAuthors\\obj\\",
+      "outputPath": "C:\\Users\\91884\\Desktop\\dummyBook\\DummyBook\\DummyBook\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

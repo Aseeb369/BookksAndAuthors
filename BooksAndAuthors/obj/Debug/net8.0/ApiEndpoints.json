@@ -9,7 +9,7 @@
     "Parameters": [],
     "ReturnTypes": [
       {
-        "Type": "System.Collections.Generic.List\u00601[[BooksAndAuthors.Controllers.BooksController\u002BBook, BooksAndAuthors, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "Type": "System.Collections.Generic.List\u00601[[BooksAndAuthors.Controllers.BooksController\u002BBook, DummyBook, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
         "MediaTypes": [
           "text/plain",
           "application/json",
@@ -18,5 +18,58 @@
         "StatusCode": 200
       }
     ]
+  },
+  {
+    "ContainingType": "BooksAndAuthors.Controllers.BooksController",
+    "Method": "RemoveItem",
+    "RelativePath": "Books",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BooksAndAuthors.Controllers.BooksController",
+    "Method": "AddItem",
+    "RelativePath": "Books",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "newBook",
+        "Type": "BooksAndAuthors.Controllers.BooksController\u002BBook",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "BooksAndAuthors.Controllers.BooksController",
+    "Method": "UpdateItem",
+    "RelativePath": "Books",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "updatedItem",
+        "Type": "BooksAndAuthors.Controllers.BooksController\u002BBook",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
   }
 ]

@@ -1,0 +1,6 @@
+@DummyBook_HostAddress = http://localhost:5087
+
+GET {{DummyBook_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
